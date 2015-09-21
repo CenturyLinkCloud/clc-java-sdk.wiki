@@ -15,3 +15,5 @@
   * [Server monitoring statistics](./2.10-Server-monitoring-statistics)
   * [Policies management](./3.5-Policies-management)
   * [Shared load balancers management](./3.6-Shared-load-balancers)
+4. User Guide - Framework adapters
+ * [Spring adapter](./4.1-Spring-adapter)
